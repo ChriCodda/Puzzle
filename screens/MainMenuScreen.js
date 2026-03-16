@@ -24,7 +24,7 @@ const MainMenuScreen = ({ navigation }) => {
           onPress={() => setSettingsVisible(true)}
         />
         <IconButton
-          name="ios-crown"
+          name="diamond"
           size={32}
           color="#ffd700"
           onPress={() => navigation.navigate('AdRemove')}

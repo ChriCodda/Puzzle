@@ -1,5 +1,7 @@
+
 import { NavigationContainer } from '@react-navigation/native';
 import { createStackNavigator } from '@react-navigation/stack';
+import { registerRootComponent } from 'expo';
 import { AppProvider } from './contexts/AppContext';
 
 // Placeholder screens
@@ -10,7 +12,7 @@ import PuzzleSelectScreen from './screens/PuzzleSelectScreen';
 
 const Stack = createStackNavigator();
 
-export default function App() {
+function App() {
   return (
     <AppProvider>
       <NavigationContainer>
@@ -24,6 +26,6 @@ export default function App() {
     </AppProvider>
   );
 }
-
+export default registerRootComponent(App);
 // TODO: Implement global state, audio, animations, and screens
 // TODO: Add comments and structure components
