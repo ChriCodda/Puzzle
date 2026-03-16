@@ -1,43 +1,41 @@
-# Welcome to your Expo app 👋
+# Puzzle Game Expo
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+App mobile di puzzle compatibile iOS/Android, sviluppata con React Native + Expo.
 
-## Get started
+## Funzionalità principali
+- Schermata principale con titolo, pulsante GIOCA, impostazioni e rimozione pubblicità
+- Selezione puzzle con griglia, difficoltà, sblocco tramite punti
+- Puzzle interattivo drag-and-drop, timer, calcolo punti, animazione congratulazioni
+- Sistema punti e sblocco puzzle, salvataggio dati con AsyncStorage
+- Audio e musica con expo-av, impostazioni personalizzabili
+- UI moderna, colorata, componenti riutilizzabili
 
-1. Install dependencies
+## Struttura cartelle
+- `/components`: componenti UI (IconButton, ModalSettings, PuzzleGrid, PuzzleBoard, AdRemoveScreen, CongratsAnimation)
+- `/screens`: MainMenuScreen, PuzzleSelectScreen, GameScreen
+- `/contexts`: AppContext per stato globale
+- `/utils`: audio.js per gestione suoni
+- `/assets/puzzles`: immagini placeholder puzzle
 
-   ```bash
-   npm install
+## Testing su iOS/Android
+1. Assicurati di avere Expo Go installato sul dispositivo.
+2. Avvia il progetto:
+   ```sh
+   npm start
    ```
+3. Scansiona il QR code con Expo Go (iOS/Android) oppure usa `npm run ios`/`npm run android` per emulatore.
 
-2. Start the app
+## Note
+- Le immagini puzzle sono placeholder: sostituiscile con immagini reali in `/assets/puzzles`.
+- Il sistema di acquisto è mock (non funzionale).
+- Il drag-and-drop è semplificato, puoi migliorarlo con React Native Reanimated.
 
-   ```bash
-   npx expo start
-   ```
+## Personalizzazione
+- Modifica i temi, difficoltà, audio e logica puzzle secondo le tue esigenze.
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
+Per domande o miglioramenti, consulta i commenti nei file sorgente.
 
 - [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
 - [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
